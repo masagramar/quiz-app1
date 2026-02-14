@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT知識確認クイズ | ビジネススキルアップ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>ITリテラシー確認クイズ</h1>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="question-number">第 1 問 / 10</p>
+        </header>
+
+        <main id="quiz-content">
+            <h2 id="question-text">問題を読み込んでいます...</h2>
+            <div id="choices-container" class="choices-grid">
+                </div>
+        </main>
+
+        <footer id="footer">
+            <p id="feedback"></p>
+            <button id="next-btn" class="hidden">次の問題へ</button>
+        </footer>
+
+        <div id="result-screen" class="hidden text-center">
+            <h2>診断結果</h2>
+            <p id="score-text"></p>
+            <button onclick="location.reload()" class="retry-btn">もう一度挑戦する</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

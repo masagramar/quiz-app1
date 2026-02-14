@@ -1,0 +1,99 @@
+/* ビジネス風カラー：ネイビー(#1a365d)と薄いグレー */
+body {
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.quiz-container {
+    background-color: #fff;
+    width: 90%;
+    max-width: 600px;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+h1 {
+    font-size: 1.25rem;
+    color: #1a365d;
+    margin: 0 0 1rem 0;
+}
+
+.progress-container {
+    background-color: #edf2f7;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    background-color: #3182ce;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#question-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.choices-grid {
+    display: grid;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    background-color: #fff;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+button:hover {
+    background-color: #f7fafc;
+    border-color: #a0aec0;
+}
+
+/* 正解・不正解時のスタイル */
+button.correct {
+    background-color: #c6f6d5;
+    border-color: #38a169;
+    color: #22543d;
+}
+
+button.wrong {
+    background-color: #fed7d7;
+    border-color: #e53e3e;
+    color: #742a2a;
+}
+
+#next-btn, .retry-btn {
+    background-color: #2b6cb0;
+    color: white;
+    border: none;
+    width: 100%;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-weight: bold;
+}
+
+.hidden { display: none; }
+.text-center { text-align: center; }
